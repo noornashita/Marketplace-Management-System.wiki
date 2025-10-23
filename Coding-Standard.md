@@ -1,4 +1,4 @@
-(PHP – Second-Hand Marketplace Management System) 
+PHP – Second-Hand Marketplace Management System
 
 Naming Conventions 
 
