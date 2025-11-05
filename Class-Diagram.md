@@ -1,1 +1,3 @@
-<img width="906" height="800" alt="Class Diagram" src="https://github.com/user-attachments/assets/fe26027d-cb06-40ee-ab75-cef780d12e1d" />
+
+<img width="1920" height="1080" alt="Class DIagram (1)" src="https://github.com/user-attachments/assets/edb0ae56-db83-4e8f-aded-a56330881e5f" />
+
